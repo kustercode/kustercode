@@ -26,6 +26,6 @@
 <img src="https://raw.githubusercontent.com/kustercode/kustercode/output/snake-dark.svg" width="100%" alt="Contribution graph being eaten by a snake" />
 
 <picture>
-  <source media="(max-width: 600px)" srcset="./assets/fx-now2-m.svg" />
-  <img src="./assets/fx-now2.svg" width="100%" alt="Now: building first open source projects in public; open to freelance web work." />
+  <source media="(max-width: 600px)" srcset="./assets/fx-now3-m.svg" />
+  <img src="./assets/fx-now3.svg" width="100%" alt="Now: building first open source projects in public; open to freelance web work. Discord: 8w6b." />
 </picture>
