@@ -1,24 +1,15 @@
-<img src="./assets/poster.svg" width="100%" alt="KUSTER — full stack developer" />
+<img src="./assets/hero.svg" width="100%" alt="KUSTER — full stack developer from Brazil" />
 
-<br />
+<img src="./assets/about.svg" width="100%" alt="About: full stack developer based in Brazil — websites, web applications, dashboards and Roblox games." />
 
-Full stack developer based in Brazil. I build websites, web applications and dashboards, and I develop games on Roblox.
+<img src="./assets/languages.svg" width="100%" alt="Languages: Português, English, Español, Français, Русский, Українська, 中文" />
 
-I speak seven languages — Português, English, Español, Français, Русский, Українська and 中文.
+<img src="./assets/stack.svg" width="100%" alt="Stack: JavaScript, TypeScript, Python, C#, Java, Luau, HTML, CSS, SQL, Git" />
 
-<img src="./assets/divider.svg" width="100%" />
+<img src="./assets/now.svg" width="100%" alt="Now: building first open source projects; available for freelance websites and landing pages" />
 
-### `STACK`
+<img src="./assets/activity.svg" width="100%" alt="Activity" />
 
-<img src="https://skillicons.dev/icons?i=js,ts,python,cs,java,lua,html,css,git&theme=dark&perline=9" alt="JavaScript, TypeScript, Python, C#, Java, Lua, HTML, CSS, Git" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=kustercode&bg_color=0b0a09&color=8d877b&line=c4141c&point=ece4d2&area=true&area_color=c4141c&hide_border=true&hide_title=true&radius=14" width="100%" alt="Contribution activity graph" />
 
-<img src="./assets/divider.svg" width="100%" />
-
-### `CURRENTLY`
-
-- Building my first open source projects
-- Available for freelance work on websites and landing pages
-
-<img src="./assets/divider.svg" width="100%" />
-
-<p align="right"><sub>☆ &nbsp;workers of the web, unite.</sub></p>
+<img src="./assets/manifesto.svg" width="100%" alt="“The philosophers have only interpreted the world, in various ways; the point is to change it.” — Karl Marx" />
