@@ -1,34 +1,24 @@
-<div align="center">
-  <img src="./assets/banner.svg" width="100%" alt="kuster — full stack developer" />
-</div>
+<img src="./assets/banner.svg" width="100%" alt="KUSTER — full stack developer" />
 
 <br />
 
-```txt
-> whoami
-  kuster — full stack developer from brazil
-  websites, web apps, dashboards and roblox games
+Full stack developer based in Brazil. I build websites, web applications and dashboards, and I develop games on Roblox.
 
-> languages --spoken
-  português · english · español · français · русский · українська · 中文
-```
+I speak seven languages — Português, English, Español, Français, Русский, Українська and 中文.
 
-<br />
+<img src="./assets/divider.svg" width="100%" />
 
-<h3>stack</h3>
+### `STACK`
 
-<img src="https://skillicons.dev/icons?i=js,ts,python,cs,java,lua,html,css,git&theme=dark" alt="stack" />
+<img src="https://skillicons.dev/icons?i=js,ts,python,cs,java,lua,html,css,git&theme=dark&perline=9" alt="JavaScript, TypeScript, Python, C#, Java, Lua, HTML, CSS, Git" />
 
-<br />
-<br />
+<img src="./assets/divider.svg" width="100%" />
 
-<h3>now</h3>
+### `CURRENTLY`
 
-- building my first open source projects
-- open to freelance work: websites and landing pages
+- Building my first open source projects
+- Available for freelance work on websites and landing pages
 
-<br />
+<img src="./assets/divider.svg" width="100%" />
 
-<div align="center">
-  <sub>— built in the dark —</sub>
-</div>
+<p align="right"><sub>☆ &nbsp;workers of the web, unite.</sub></p>
