@@ -1,16 +1,34 @@
-## Hi there 👋
+<div align="center">
+  <img src="./assets/banner.svg" width="100%" alt="kuster — full stack developer" />
+</div>
 
-<!--
-**kustercode/kustercode** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br />
 
-Here are some ideas to get you started:
+```txt
+> whoami
+  kuster — full stack developer from brazil
+  websites, web apps, dashboards and roblox games
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+> languages --spoken
+  português · english · español · français · русский · українська · 中文
+```
+
+<br />
+
+<h3>stack</h3>
+
+<img src="https://skillicons.dev/icons?i=js,ts,python,cs,java,lua,html,css,git&theme=dark" alt="stack" />
+
+<br />
+<br />
+
+<h3>now</h3>
+
+- building my first open source projects
+- open to freelance work: websites and landing pages
+
+<br />
+
+<div align="center">
+  <sub>— built in the dark —</sub>
+</div>
