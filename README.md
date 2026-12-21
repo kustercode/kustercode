@@ -1,4 +1,4 @@
-<img src="./assets/banner.svg" width="100%" alt="KUSTER — full stack developer" />
+<img src="./assets/poster.svg" width="100%" alt="KUSTER — full stack developer" />
 
 <br />
 
